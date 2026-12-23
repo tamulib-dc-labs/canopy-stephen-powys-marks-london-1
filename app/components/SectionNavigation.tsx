@@ -18,6 +18,7 @@ const sections = {
     label: "Browse categories",
     links: [
       ["london-collection", "London Collection"],
+      ["london-collection-part-2", "London Collection, Part 2"],
       ["aerial-photographs", "Aerial photographs"],
       ["river-thames", "River Thames"],
       ["buildings", "Buildings"],

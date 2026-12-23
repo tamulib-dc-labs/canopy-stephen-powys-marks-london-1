@@ -454,3 +454,42 @@
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
+
+/* Links between the pages of a section (SectionNavigation.tsx) */
+.section-navigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.section-navigation a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  color: var(--color-accent-default);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.section-navigation a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration-thickness: 3px;
+}
+
+.section-navigation a:focus-visible {
+  outline: 2px solid var(--color-accent-default);
+  outline-offset: 3px;
+}
+
+/* Footer columns stack on narrow screens so the page never scrolls sideways */
+.tamu-footer__columns {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 768px) {
+  .tamu-footer__columns {
+    grid-template-columns: 1fr 2fr 1fr;
+  }
+}

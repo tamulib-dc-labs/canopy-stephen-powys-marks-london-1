@@ -1,46 +1,29 @@
 ---
-title: Homepage example
-description: This is a homapage example for a Canopy IIIF project template.
-image: https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5/950,520,7100,4740/!1200,630/0/default.jpg
+title: "Home"
+description: "The Stephen Powys Marks London Collection is comprised of views of London ranging from original maps and plans from the 18th to the 20th centuries, and facsimiles from the 16th and 17th centuries."
+image: https://digitalcollections.library.tamu.edu/iiif/2/f75%2Fimage-londonmaps-3736648-01-f8b85a23-02ba-406c-a6a3-4ebd26407576.jp2/full/!1200,630/0/default.jpg
+referencedManifests:
+  - https://digitalcollections.library.tamu.edu/do/04343092-c396-40b9-9b9e-14e1612a9bc6/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/19dd1945-842d-4aa4-ad71-5b9e4281c1e7/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/2899d72d-59ef-4054-a826-cf239fd024e4/metadata/iiifmanifest/default.jsonld
 ---
 
-<Interstitials.Hero
-  headline="Use this Canopy IIIF template to create a new digital project"
-  description="This starter is yours to configure, add context to, and publish a collection that fits your project."
-  background="theme"
-  random={true}
-  links={[
-    {
-      href: "/about/get-started",
-      title: "Get Started",
-      type: "primary",
-    },
-    {
-      href: "https://nulib-ds.github.io/canopy/docs/",
-      title: "Read documentation",
-      type: "secondary",
-    },
-  ]}
-/>
+<LandingHero headline="The Stephen Powys Marks London Collection, Part 1" />
 
 <Container>
 
-## Getting started
+The Stephen Powys Marks London Collection is comprised of views of London ranging from original maps and plans from the 18th to the 20th centuries, and facsimiles from the 16th and 17th centuries. There is a range of secondary materials on the city of London as well. It is comprehensive in nature consisting of over 2,400 items, including thirty-three atlases and approximately six hundred maps.
 
-Canopy IIIF is an open-source static site generator designed for IIIF collections. This template is ready for your collection, context, and publishing.
+This is the collection of Stephen Powys Marks, who was the Secretary of the London Topographical Society and thus in a position to build up their collection and begin his own. Stephen Powys Marks, an architect and literary historian published "The Map of Mid-Sixteenth Century London: an investigation into the relationship between a copper-engraved map and its derivatives." Stephen’s father was a founding member of the Preservation of Historic Buildings.
 
-### Point to your collection
+Stephen Powys Marks approached Dr. Larry Mitchell, former Director of Cushing Memorial Library & Archives, to gage interest the Texas A&M University Libraries in aquiring his collection. At that time, Dr. Mitchell was the editor of the Powys Journal, an annual academic publication of The Powsy Society, and Stephen Powys Marks was the managing editor in England.
 
-- Open `canopy.yml` and set `collection` to the IIIF Collection you want to feature.
-- Review `metadata` and `featured` entries—adjust them to suit the facets and works you want to highlight.
+The collection was of interest to the University from the start. Several members from different departments, such as History and English, wrote letters to gain support for the acqusition of the collection. Because Cushing Memorial Library & Archives could guarantee the collection would stay as a whole and several departments across the University provided support for the aqusition, the Library was able to aquire the only complete collection of the London Topographical Society outside of the Society's holdings.
 
-### Tune layouts and pages
+The collection offers valuable research potential for literary scholars providing both primary and secondary materials on London ranging from books, maps, and illustrations. The collection provides an interdisciplinary appeal from English literature, architecture, archaeology, social policy, politics, geography, urban planning, and business. London was a leading metropolis, the capital of an important industrial nation, a center for English language and culture, and for a century the seat of global finance.
 
-- Customize `content/index.mdx`, `content/about/`, and add new folders under `content/` for exhibits or guides.
-- Modify `content/works/_layout.mdx` to control how individual manifests render.
-- Update `content/_app.mdx` to adjust site-wide structure.
-- Browse the component catalog and usage patterns in the docs to extend the narrative beyond default manifests.
+[View Part 2 of this exhibit!](https://spotlight.library.tamu.edu/spotlight/london-maps-batch-2)
 
-<RelatedItems top={3} />
+<ReferencedItems />
 
 </Container>

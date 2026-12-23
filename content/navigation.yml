@@ -1,4 +1,8 @@
 navigation:
+  - href: /topics
+    label: Topics
+  - href: /browse
+    label: Browse
   - href: /search
     label: Works
   - href: /about
